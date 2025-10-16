@@ -1,0 +1,94 @@
+body{
+    width: 1280;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #EFEFEF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #505050;
+}
+
+
+h1{
+    color: #a9a9a9;
+    font-size: 47px;
+}
+
+
+header{
+    text-align: center; 
+    background-color: #2e8396;
+    border-radius: 27px;
+    padding-bottom: 7px;
+}
+
+
+nav{
+    margin: 15px;
+    background-color: #57a0c2;
+    border-radius: 27px;
+    height: 70px;
+}
+
+a{
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 17px;
+    display: inline-block;
+    width: 170px;
+    font-size: 20px;
+    padding: 7px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+a:link, a:visited{
+    color: #EFEFEF;
+}
+
+a:hover{
+    color: #2e8396;
+    background-color: #EFEFEF;
+}
+
+div{
+    padding: 7px;
+    margin-top: 15px;
+    text-align: justify;
+}
+
+h2{
+    font-size: 27px;
+}
+
+p{
+    font-size: 20px;
+    
+}
+
+img{
+    display: block;
+    width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 27px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.image{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#copy{
+    text-align: center;
+    font-weight: bold;
+}
+
+footer{
+    background-color: #2e8396;
+    color: #EFEFEF;
+    bottom: 0;
+    width: 100%;
+    position: fixed;
+}
+
