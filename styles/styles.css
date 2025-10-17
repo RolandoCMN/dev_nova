@@ -92,3 +92,33 @@ footer{
     position: fixed;
 }
 
+#map{
+    text-align: center;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);
+    border-radius: 27px;
+
+}
+
+#dados{
+    text-align: center;
+}
+
+.contact{
+     text-decoration: none;
+     width: 50%;
+     color: #2e8396;
+     display: block;
+     font-size: 30px;
+     text-align: center;
+     
+}
+
+.contact:link,.contact:visited{
+    color: #2e8396;
+}
+
+.contact:hover{
+    font-style: italic;
+    font-size: 24px;
+}
+
